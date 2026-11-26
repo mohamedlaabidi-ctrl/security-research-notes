@@ -1,0 +1,42 @@
+# OS metadata
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Editor / IDE folders
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+\#*\#
+
+# Obsidian (keep vault config out of the public repo)
+.obsidian/
+
+# Private / internal planning & templates (kept local only)
+pwn-college/plans/
+reference/
+templates/
+
+# Temporary / scratch / draft artifacts
+*.tmp
+*.bak
+*.orig
+~*
+
+# Environment and secrets (just in case)
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Node / Python artifacts (if any tooling is added later)
+node_modules/
+__pycache__/
+*.pyc
+.venv/
+venv/
