@@ -20,7 +20,12 @@ security-research-notes/
         ├── 02-computer-memory.md
         ├── 03-nibbling-on-numbers.md
         ├── 04-the-stack.md
-        └── 05-output-and-input.md
+        ├── 05-output-and-input.md
+        ├── 06-software-introspection.md
+        ├── 07-control-flow.md
+        ├── 08-endian-escapades.md
+        ├── 09-assembly-assortment.md
+        └── 10-the-stack-revisited.md
 ```
 
 ## Writeup index
@@ -32,13 +37,18 @@ security-research-notes/
 | 3 | [`03-nibbling-on-numbers.md`](pwn-college/computing-101/03-nibbling-on-numbers.md) | Nibbling on Numbers | binary, hex, signed/unsigned | Ready |
 | 4 | [`04-the-stack.md`](pwn-college/computing-101/04-the-stack.md) | The Stack | `rsp`, `pop`, stack layout | Ready |
 | 5 | [`05-output-and-input.md`](pwn-college/computing-101/05-output-and-input.md) | Output and Input | `lea` vs `mov`, RIP-relative, `.asciz`, syscalls | Draft |
+| 6 | [`06-software-introspection.md`](pwn-college/computing-101/06-software-introspection.md) | Software Introspection | `gdb`, `objdump`, `strace`, stepping, registers | Draft |
+| 7 | [`07-control-flow.md`](pwn-college/computing-101/07-control-flow.md) | Control Flow | branches, jump tables, loops, `.so`, calling convention | Ready |
+| 8 | [`08-endian-escapades.md`](pwn-college/computing-101/08-endian-escapades.md) | Endian Escapades | little-endian, `movsx`/`movzx`, multi-chunk offsets | Ready |
+| 9 | [`09-assembly-assortment.md`](pwn-college/computing-101/09-assembly-assortment.md) | Assembly Assortment | bitwise ops, shifts, scaled addressing, string loops | Ready |
+| 10 | [`10-the-stack-revisited.md`](pwn-college/computing-101/10-the-stack-revisited.md) | The Stack, Revisited | stack frames, stale data, `envp`/GDB alignment | Draft |
 
 > **Status key:** `Ready` = reviewed, can be published. `Draft` = contains `[TODO / CHECK]` markers that need verification.
 
 ## Progress
 
 - ✅ Linux Luminarium — 100% complete (all 16 modules)
-- 🔄 Computing 101 — 5/13 modules written up (Your First Program through Output and Input)
+- 🔄 Computing 101 — 10/13 modules written up (Your First Program through The Stack, Revisited)
 - ⬜ Playing With Programs — not started
 - ⬜ Intro to Cybersecurity — not started
 - ⬜ Program Security — not started
