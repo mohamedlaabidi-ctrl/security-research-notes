@@ -52,3 +52,7 @@ security-research-notes/
 - ⬜ Playing With Programs — not started
 - ⬜ Intro to Cybersecurity — not started
 - ⬜ Program Security — not started
+- ⬜ System Security — not started
+- ⬜ Software Exploitation — not started
+ 
+ 
