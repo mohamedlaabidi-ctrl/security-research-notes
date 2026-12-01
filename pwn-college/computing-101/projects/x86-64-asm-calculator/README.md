@@ -39,5 +39,5 @@ Unsupported operators exit with status `1`.
 
 ## Related Writeups
 
-- [Numbers as Strings (Part 1)](../../pwn-college/computing-101/11-numbers-as-strings-pt1.md) — `atoi`, `itoa`, and multi-file linking
-- [Numbers as Strings (Part 2 — Calculator)](../../pwn-college/computing-101/12-numbers-as-strings-pt2.md) — `argv` pointers, operator dispatch, and unary operators
+- [Numbers as Strings (Part 1)](../../11-numbers-as-strings-pt1.md) — `atoi`, `itoa`, and multi-file linking
+- [Numbers as Strings (Part 2 — Calculator)](../../12-numbers-as-strings-pt2.md) — `argv` pointers, operator dispatch, and unary operators
