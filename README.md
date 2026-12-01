@@ -14,6 +14,12 @@ Personal study notes and writeups for offensive security, [pwn.college](https://
 security-research-notes/
 ├── README.md
 ├── .gitignore
+├── projects/
+│   └── x86-64-asm-calculator/
+│       ├── README.md
+│       ├── cal.s
+│       ├── dig_to_str.s
+│       └── str_to_dig.s
 └── pwn-college/
     ├── linux-luminarium/
     │   ├── 01-hello-hackers.md
@@ -46,6 +52,12 @@ security-research-notes/
         ├── 11-numbers-as-strings-pt1.md
         └── 12-numbers-as-strings-pt2.md
 ```
+
+## Projects
+
+| Project | Description | Tech |
+| --- | --- | --- |
+| [`x86-64-asm-calculator`](projects/x86-64-asm-calculator/) | Standalone Linux CLI calculator (binary arithmetic, bitwise, and unary ops) with custom `atoi`/`itoa` and raw syscalls | x86-64 Assembly (`as`, `ld`) |
 
 ## Writeup index
 
