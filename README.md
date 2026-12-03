@@ -45,10 +45,16 @@ security-research-notes/
         ├── 10-the-stack-revisited.md
         ├── 11-numbers-as-strings-pt1.md
         ├── 12-numbers-as-strings-pt2.md
+        ├── 13-numbers-as-strings-pt3.md
         └── projects/
-            └── x86-64-asm-calculator/
+            ├── x86-64-asm-calculator/
+            │   ├── README.md
+            │   ├── cal.s
+            │   ├── dig_to_str.s
+            │   └── str_to_dig.s
+            └── x86-64-asm-printf/
                 ├── README.md
-                ├── cal.s
+                ├── printf.s
                 ├── dig_to_str.s
                 └── str_to_dig.s
 ```
@@ -58,6 +64,7 @@ security-research-notes/
 | Project | Description | Tech |
 | --- | --- | --- |
 | [`x86-64-asm-calculator`](pwn-college/computing-101/projects/x86-64-asm-calculator/) | Standalone Linux CLI calculator (binary arithmetic, bitwise, and unary ops) with custom `atoi`/`itoa` and raw syscalls | x86-64 Assembly (`as`, `ld`) |
+| [`x86-64-asm-printf`](pwn-college/computing-101/projects/x86-64-asm-printf/) | Standalone Linux custom `printf` supporting `\n`, `\\`, `%%`, `%d`, `%s`, and `\xHH` raw hex bytes with raw syscalls | x86-64 Assembly (`as`, `ld`) |
 
 ## Writeup index
 
@@ -100,13 +107,14 @@ security-research-notes/
 | 10 | [`10-the-stack-revisited.md`](pwn-college/computing-101/10-the-stack-revisited.md) | The Stack, Revisited | stack frames, stale data, `envp`/GDB alignment | Draft |
 | 11 | [`11-numbers-as-strings-pt1.md`](pwn-college/computing-101/11-numbers-as-strings-pt1.md) | Numbers as Strings (Part 1) | `atoi`, `itoa`, multi-file linking, stack buffers, `gdb` | Ready |
 | 12 | [`12-numbers-as-strings-pt2.md`](pwn-college/computing-101/12-numbers-as-strings-pt2.md) | Numbers as Strings (Part 2 — Calculator) | `argv` pointers, operator dispatch, bitwise/unary ops | Ready |
+| 13 | [`13-numbers-as-strings-pt3.md`](pwn-college/computing-101/13-numbers-as-strings-pt3.md) | Numbers as Strings (Part 3 — Custom printf) | format parsing, `\n`/`\\`/`%%`/`%d`/`%s`/`\xHH`, stack offsets | Ready |
 
 > **Status key:** `Ready` = reviewed, can be published. `Draft` = contains `[TODO / CHECK]` markers that need verification.
 
 ## Progress
 
 - ✅ Linux Luminarium — 100% complete (16/16 modules, 128/128 challenges)
-- 🔄 Computing 101 — 10/13 modules complete, Numbers as Strings in progress (17/24 challenges)
+- 🔄 Computing 101 — 11/13 modules complete (Numbers as Strings 24/24 done)
 - ⬜ Playing With Programs — not started
 - ⬜ Intro to Cybersecurity — not started
 - ⬜ Program Security — not started
